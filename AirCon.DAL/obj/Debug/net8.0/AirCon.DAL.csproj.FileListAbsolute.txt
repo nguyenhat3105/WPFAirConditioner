@@ -1,0 +1,15 @@
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\bin\Debug\net8.0\AirCon.DAL.deps.json
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\bin\Debug\net8.0\AirCon.DAL.dll
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\bin\Debug\net8.0\AirCon.DAL.pdb
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\obj\Debug\net8.0\AirCon.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\obj\Debug\net8.0\AirCon.DAL.AssemblyInfoInputs.cache
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\obj\Debug\net8.0\AirCon.DAL.AssemblyInfo.cs
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\obj\Debug\net8.0\AirCon.DAL.csproj.CoreCompileInputs.cache
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\obj\Debug\net8.0\AirCon.DAL.sourcelink.json
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\obj\Debug\net8.0\AirCon.DAL.dll
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\obj\Debug\net8.0\refint\AirCon.DAL.dll
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\obj\Debug\net8.0\AirCon.DAL.pdb
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\obj\Debug\net8.0\ref\AirCon.DAL.dll
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\bin\Debug\net8.0\AirCon.DAL.runtimeconfig.json
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\obj\Debug\net8.0\AirCon.DAL.csproj.AssemblyReference.cache
+C:\Users\CONG NHAT\OneDrive\Desktop\C#\Session3-OOP\AirCon_Test\AirCon.DAL\obj\Debug\net8.0\AirCon.DAL.genruntimeconfig.cache
